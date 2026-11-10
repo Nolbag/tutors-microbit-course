@@ -22,10 +22,10 @@ Adapted by Paul Nolan and Sophie Hayes from the [original course](https://github
 
 ## MakeCode projects
 
-- Finished car with power-ups: https://makecode.microbit.org/S97008-07416-41442-62980
+- Finished car with power-ups: https://makecode.microbit.org/_CEUadvWwi3Pi
 - Finished remote: https://makecode.microbit.org/96640-63492-24223-76730
 
-Both use radio group `10`. Each team must change it to a unique number on **both** devices.
+The car example starts on radio group `5` and the remote example starts on `10`. Set the **same unique group** on both devices before testing.
 
 ## Publishing
 
